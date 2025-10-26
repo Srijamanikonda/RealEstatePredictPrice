@@ -1,0 +1,8 @@
+flask
+scikit-learn
+pandas
+numpy 
+matplotlib
+joblib
+geopy # For geocoding (converting address text to coordinates)
+folium # For creating the interactive map visualization
